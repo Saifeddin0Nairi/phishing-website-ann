@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.keras binary
+# Keep the data files byte for byte
+data/** -text
